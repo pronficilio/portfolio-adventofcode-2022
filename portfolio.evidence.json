@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "repo": {
+    "name": "portfolio-adventofcode-2022",
+    "root": "D:/xampp73/htdocs/adventofcode",
+    "has_git": true,
+    "remotes": [
+      "https://github.com/pronficilio/portfolio-adventofcode-2022.git"
+    ]
+  },
+  "project": {
+    "title": "Advent of Code 2022 Solutions",
+    "one_liner": "Standalone Advent of Code 2022 solver scripts in PHP, plus a small set of Python experiments and runner prototypes.",
+    "project_type": "cli",
+    "status": "unknown",
+    "description": "This repository captures Advent of Code 2022 problem-solving work as standalone scripts. The tracked tree is mostly PHP day solvers with a few Python experiments; many PHP files read local inputs/day-*.txt fixtures, while adven.py references a separate Python template structure that is not committed here."
+  },
+  "tech_stack": {
+    "languages": [
+      "PHP",
+      "Python"
+    ],
+    "frontend": [],
+    "backend": [
+      "PHP"
+    ],
+    "datastores": [],
+    "cloud": [],
+    "infra_devops": [],
+    "testing": [],
+    "tooling": [
+      "Git",
+      "PHP CLI",
+      "Python 3"
+    ]
+  },
+  "how_to_run": {
+    "prerequisites": [
+      "PHP CLI",
+      "Local puzzle input files under inputs/day-*.txt for many PHP scripts"
+    ],
+    "setup_steps": [
+      "Open a shell in the repository root.",
+      "Provide the expected local text inputs under inputs/day-*.txt; many PHP scripts reference those paths directly.",
+      "Run an individual solver file with PHP, for example php \"day-4.php\"."
+    ],
+    "dev_command": "php \"day-4.php\"",
+    "build_command": "unknown",
+    "test_commands": [],
+    "lint_commands": [],
+    "docker": {
+      "has_dockerfile": false,
+      "has_compose": false,
+      "commands": []
+    },
+    "docs_references": [
+      ".gitignore",
+      "day-4.php",
+      "day-10.php",
+      "day-25.php",
+      "adven.py"
+    ]
+  },
+  "quality_signals": {
+    "ci": {
+      "present": false,
+      "providers": [],
+      "config_paths": []
+    },
+    "linting": {
+      "present": false,
+      "tools": [],
+      "evidence_paths": []
+    },
+    "formatting": {
+      "present": false,
+      "tools": [],
+      "evidence_paths": []
+    },
+    "type_checking": {
+      "present": false,
+      "tools": [],
+      "evidence_paths": []
+    },
+    "tests": {
+      "present": false,
+      "levels": [],
+      "frameworks": [],
+      "evidence_paths": []
+    }
+  },
+  "cv_bullets": [
+    {
+      "bullet": "Built a collection of standalone PHP solver scripts for Advent of Code 2022 challenges.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-4.php",
+        "day-10.php",
+        "day-16 part2.php",
+        "day-22 part2.php",
+        "day-25.php"
+      ],
+      "notes": "The tracked tree is organized around day-specific PHP files rather than a single application entry point."
+    },
+    {
+      "bullet": "Structured the PHP solutions around local day-specific text inputs and direct console output.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-4.php",
+        "day-10.php",
+        "day-25.php",
+        "inputs/day-4.txt",
+        "inputs/day-10.txt",
+        "inputs/day-25.txt"
+      ],
+      "notes": "Representative PHP solvers use file_get_contents() against inputs/day-*.txt and echo final answers."
+    },
+    {
+      "bullet": "Implemented interval parsing and overlap detection logic that emits separate Part 1 and Part 2 results.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-4.php"
+      ],
+      "notes": "The script parses numeric ranges from comma-separated input and reports two outputs."
+    },
+    {
+      "bullet": "Implemented stack parsing and move execution for crate-rearrangement style puzzles.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-5 part1.php"
+      ],
+      "notes": "The solver parses a text diagram into stacks and applies move instructions across piles."
+    },
+    {
+      "bullet": "Produced both numeric output and ASCII-art rendering from a cycle-based simulation.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-10.php"
+      ],
+      "notes": "The script calculates Part 1 and renders a multi-line Part 2 grid."
+    },
+    {
+      "bullet": "Built shortest-path caching and path-combination logic for a valve-network optimization problem.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-16 part2.php"
+      ],
+      "notes": "The solver memoizes distances between valves and compares disjoint paths for a higher combined score."
+    },
+    {
+      "bullet": "Implemented custom region and direction transforms for cube-like map wrapping.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-22 part2.php"
+      ],
+      "notes": "The script maps moves across numbered regions and rewrites orientation during edge transitions."
+    },
+    {
+      "bullet": "Built time-aware grid pathfinding that caches moving hazard states by minute.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-24 part2.php"
+      ],
+      "notes": "The solver generates wind positions over time and searches reachable positions minute by minute."
+    },
+    {
+      "bullet": "Implemented custom balanced base-5 conversion for the Day 25 SNAFU number format.",
+      "confidence": "high",
+      "evidence_paths": [
+        "day-25.php"
+      ],
+      "notes": "The script converts from SNAFU digits to decimal and back into SNAFU output."
+    },
+    {
+      "bullet": "Prototyped a set-based movement simulation in Python for Day 23-style elf motion rules.",
+      "confidence": "high",
+      "evidence_paths": [
+        "test.py"
+      ],
+      "notes": "This is exploratory puzzle code rather than a formal automated test."
+    }
+  ],
+  "repo_stats": {
+    "tracked_file_count": 45,
+    "approx_loc": 5868,
+    "commit_count": 24
+  },
+  "red_flags": [
+    {
+      "issue": "Many PHP scripts depend on local inputs/day-*.txt files that are ignored by git and not part of the tracked repository contents.",
+      "paths": [
+        ".gitignore",
+        "day-4.php",
+        "day-10.php",
+        "inputs/day-4.txt"
+      ],
+      "notes": "git check-ignore reports that .gitignore ignores *.txt, so a fresh clone would not include those inputs."
+    },
+    {
+      "issue": "The checked-in Python runner is not self-contained and imports modules that are missing from this repository.",
+      "paths": [
+        "adven.py"
+      ],
+      "notes": "The file imports src.day01..day25 and utils.aocUtils, and running python adven.py 1 fails with ModuleNotFoundError: No module named 'src'."
+    },
+    {
+      "issue": "The repository root mixes finalized solver scripts with exploratory or helper files, which leaves the main entry point ambiguous.",
+      "paths": [
+        "hoy.php",
+        "creaCasos.php",
+        "test.py",
+        "test2.py"
+      ],
+      "notes": "These files contain inline data, exploratory logic, or no code at all, and the tracked tree originally had no README to define a canonical workflow."
+    }
+  ]
+}
